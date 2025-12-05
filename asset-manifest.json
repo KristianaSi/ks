@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/KristianaSi/ks/static/css/main.f855e6bc.css",
+    "main.js": "/KristianaSi/ks/static/js/main.a9e6deda.js",
+    "static/js/453.117b0875.chunk.js": "/KristianaSi/ks/static/js/453.117b0875.chunk.js",
+    "static/media/logo.svg": "/KristianaSi/ks/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/KristianaSi/ks/index.html",
+    "main.f855e6bc.css.map": "/KristianaSi/ks/static/css/main.f855e6bc.css.map",
+    "main.a9e6deda.js.map": "/KristianaSi/ks/static/js/main.a9e6deda.js.map",
+    "453.117b0875.chunk.js.map": "/KristianaSi/ks/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.a9e6deda.js"
+  ]
+}
